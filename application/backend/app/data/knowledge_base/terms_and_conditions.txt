@@ -1,0 +1,227 @@
+TRIPO
+TERMS AND CONDITIONS
+Version: 1.0
+Effective Date: 7 August 2026
+
+IMPORTANT NOTICE
+These Terms and Conditions ("Terms") govern your access to and use of the Tripo travel-planning and booking platform ("Tripo", "Platform", "we", "us" or "our"). By creating an account, using the Platform, requesting an itinerary, making a booking, or otherwise using our services, you agree to these Terms.
+
+These Terms are designed as a synthetic/testing document for the Tripo application. They are not legal advice and should be reviewed and adapted by qualified legal counsel before production use.
+
+1. DEFINITIONS
+1.1 "User", "you" or "your" means any person using Tripo.
+1.2 "Booking" means a confirmed reservation for a flight, hotel, accommodation, vehicle, attraction, activity, transfer, package, or other travel service.
+1.3 "Travel Provider" means an airline, hotel, accommodation provider, car-rental company, transfer provider, attraction, activity operator, tour operator, payment provider, or other third party supplying a travel service.
+1.4 "Itinerary" means a proposed or confirmed sequence of travel services and activities.
+1.5 "Fare Rules" means the cancellation, amendment, refund, baggage, no-show and other rules applicable to a particular travel product.
+1.6 "Booking Amount" means the amount charged or payable for a Booking, including applicable taxes and disclosed fees.
+1.7 "Service Fee" means any Tripo platform, facilitation, convenience, processing or support fee disclosed before payment.
+1.8 "Refund" means an amount returned to the User after cancellation, adjustment, failed fulfillment, or another eligible event.
+1.9 "Force Majeure Event" means an event outside reasonable control, including severe weather, natural disaster, epidemic, government restriction, war, civil disturbance, strike, infrastructure failure, major technical outage, or transportation disruption.
+
+2. ABOUT TRIPO
+2.1 Tripo is a technology platform that helps Users discover, compare, plan, coordinate and, where supported, book travel services.
+2.2 Tripo may act as a facilitator or technology intermediary rather than the actual provider of the travel service.
+2.3 The actual service may be supplied by a Travel Provider under that provider's own rules.
+2.4 Where a Travel Provider's terms conflict with these Terms regarding the underlying travel service, the Travel Provider's mandatory service-specific rules may apply.
+2.5 The applicable cancellation, refund and amendment rules will be displayed during booking whenever those rules are available to Tripo.
+
+3. ELIGIBILITY AND ACCOUNT
+3.1 You must provide accurate information necessary to create an account or make a Booking.
+3.2 You are responsible for maintaining the confidentiality of authentication credentials and for activity performed through your account.
+3.3 You must not create an account using false identity information or impersonate another person.
+3.4 Tripo may suspend or restrict an account where there is suspected fraud, abuse, unlawful activity, payment misuse, security risk, or material breach of these Terms.
+3.5 If you believe your account has been compromised, you must notify Tripo promptly.
+
+4. AI-ASSISTED TRAVEL PLANNING
+4.1 Tripo may use artificial intelligence and automated agents to understand requests, generate itinerary suggestions, compare options, summarize policies, monitor conditions, and recommend changes.
+4.2 AI-generated recommendations are decision-support outputs and are not a guarantee of availability, suitability, safety, price, weather, travel time, visa eligibility, or provider performance.
+4.3 A suggested itinerary is not a Booking unless Tripo expressly confirms the Booking.
+4.4 The User remains responsible for reviewing names, dates, destinations, passenger details, travel documents, cancellation rules, prices, and other material information before confirming a Booking.
+4.5 Tripo may use multiple specialized agents, including interaction, itinerary, weather, booking and notification components. An agent recommendation does not override the official rules of a Travel Provider or government authority.
+4.6 Tripo may revise an itinerary when new information becomes available, including weather changes, delays, closures, traffic, availability changes or User instructions.
+
+5. AVAILABILITY AND PRICING
+5.1 Travel inventory and prices are generally supplied by third-party providers or aggregators and may change without notice before confirmation.
+5.2 A displayed price is not necessarily guaranteed until the relevant provider confirms the Booking and payment is successfully processed.
+5.3 Taxes, resort fees, baggage fees, seat fees, security deposits, local charges and other mandatory amounts may apply where disclosed by the provider.
+5.4 If a material price or availability error occurs before confirmation, Tripo may request reconfirmation or cancel the affected request and provide a refund of amounts actually received for that affected Booking, subject to applicable law.
+5.5 Currency conversion values may be estimates and may differ from the amount ultimately charged by a bank or card issuer.
+
+6. BOOKING CONFIRMATION
+6.1 A Booking is confirmed only when Tripo or the applicable Travel Provider issues a confirmation number, voucher, ticket, PNR, reservation identifier or equivalent confirmation.
+6.2 A payment authorization or pending transaction does not by itself establish a confirmed Booking.
+6.3 Users must verify the confirmation details immediately.
+6.4 Tripo may communicate booking confirmations, changes, cancellation notices, payment updates and refund information through email, SMS, push notification or other enabled channels.
+
+7. FLIGHT BOOKINGS
+7.1 Flight tickets are subject to the fare rules and conditions of the applicable airline.
+7.2 Airlines may impose their own cancellation, rebooking, baggage, check-in, no-show and refund rules.
+7.3 Tripo does not control airline schedules, aircraft operations, airport security, air-traffic restrictions or airline operational decisions.
+7.4 Users are responsible for valid identity documents, passports, visas, transit permissions and other required travel documentation.
+7.5 Failure to travel on one segment may affect subsequent segments depending on the airline's rules.
+7.6 A no-show may result in loss of the fare or additional penalties.
+7.7 Seat selection, meals, baggage and other ancillary services are subject to availability and provider rules.
+
+8. HOTEL AND ACCOMMODATION BOOKINGS
+8.1 Hotel reservations are subject to the property's applicable rate plan and cancellation rules.
+8.2 "Free cancellation" means cancellation without the property's stated cancellation charge only until the specific deadline shown for that Booking.
+8.3 After the free-cancellation deadline, the property may charge a cancellation fee or retain some or all of the Booking Amount.
+8.4 Non-refundable rates generally cannot be refunded except where the provider or applicable law permits otherwise.
+8.5 Hotels may require a security deposit, credit-card authorization, local tax, resort fee or other payment at check-in.
+8.6 Room allocation, early check-in, late check-out, special requests and amenities are subject to property availability.
+
+9. CARS, TRANSFERS AND GROUND TRANSPORT
+9.1 Rental and transfer bookings are subject to provider-specific rules.
+9.2 The User must satisfy age, licence, deposit, identification and other eligibility requirements.
+9.3 Fuel, tolls, parking, permits, interstate charges, damage fees and other extras may be payable where applicable.
+9.4 Late arrival, failure to collect a vehicle, or failure to appear for a transfer may be treated as a no-show.
+
+10. ATTRACTIONS AND ACTIVITIES
+10.1 Activities are subject to provider capacity, operating hours, safety requirements and eligibility rules.
+10.2 Certain activities may have age, height, weight, health, clothing, identification or skill requirements.
+10.3 The activity provider may require a waiver or additional consent.
+10.4 Activity cancellations and refunds follow the provider's stated rules unless a specific Tripo protection applies.
+
+11. CANCELLATION BY THE USER
+11.1 A User may request cancellation through the supported Tripo booking-management interface.
+11.2 Cancellation eligibility depends on the Booking's specific cancellation policy.
+11.3 Cancellation charges may increase as the departure, check-in, pickup or activity time approaches.
+11.4 A Booking marked "non-refundable" may not be eligible for a monetary refund.
+11.5 Tripo may deduct applicable Travel Provider cancellation penalties, Tripo Service Fees that are expressly non-refundable, payment processing charges where legally permitted, and other disclosed non-refundable amounts.
+11.6 Partial cancellation may be subject to different rules from cancellation of the entire Booking.
+11.7 A cancellation request is effective only when Tripo records the request and provides a cancellation acknowledgement, or when the relevant Travel Provider confirms cancellation through an accepted channel.
+11.8 Users should not assume that simply deleting an itinerary cancels a Booking.
+
+12. STANDARD SYNTHETIC CANCELLATION MATRIX
+The following matrix is a default Tripo testing policy only. A product-specific policy displayed at checkout takes precedence.
+
+Flight:
+- More than 72 hours before departure: provider penalty may apply; refundable balance after eligible deductions.
+- 24–72 hours before departure: higher provider penalty may apply.
+- Less than 24 hours before departure: refund may be unavailable depending on fare rules.
+- No-show: generally non-refundable unless provider rules state otherwise.
+
+Hotel:
+- Before the stated free-cancellation deadline: 100% of the eligible room amount refundable.
+- After free-cancellation deadline: provider cancellation fee may equal one night, a percentage, or the full amount.
+- Non-refundable rate: no monetary refund unless provider or law permits.
+- No-show: generally subject to the property's no-show policy.
+
+Car rental / transfer:
+- Before the provider's free-cancellation deadline: eligible amount refundable.
+- After deadline: partial or full penalty may apply.
+- No-show: may be non-refundable.
+
+Activities:
+- Before provider deadline: eligible amount refundable.
+- After deadline: partial/full penalty according to provider.
+- Provider cancellation: eligible refund or alternative where offered.
+
+13. REFUNDS
+13.1 Refund eligibility is determined by the applicable Booking and cancellation policy.
+13.2 Where a Travel Provider must return money to Tripo before Tripo can return it to the User, Tripo will initiate or process the User refund after receiving the provider's refundable amount, subject to applicable payment procedures.
+13.3 Refunds are normally returned to the original payment instrument or account used for the transaction, unless an alternative is required or permitted.
+13.4 Tripo does not guarantee a particular banking settlement time because banks, card networks and payment providers may require additional processing time.
+13.5 Service fees, convenience fees, booking fees, insurance premiums, cancellation-protection premiums and promotional discounts may be non-refundable where clearly disclosed.
+13.6 If only part of a Booking is cancelled, the refund may be calculated at component level.
+13.7 Where a coupon or discount reduced the Booking Amount, the refunded amount may exclude the non-refundable promotional component.
+13.8 Duplicate, failed or reversed payments will be handled according to payment-provider settlement records.
+13.9 If a refund is delayed beyond the stated processing window, the User may contact Tripo support with the Booking identifier and payment reference.
+
+14. TRIPO CANCELLATION PROTECTION
+14.1 Tripo may offer optional Cancellation Protection on selected products.
+14.2 Eligibility, price, coverage, deadline and exclusions will be shown before purchase.
+14.3 Unless expressly stated otherwise, purchasing Cancellation Protection does not guarantee a cash refund of the entire Booking Amount.
+14.4 Protection may waive specified cancellation charges only when the User cancels within the stated protection window and satisfies all conditions.
+14.5 The protection fee itself may be non-refundable once purchased.
+14.6 Protection does not normally cover no-shows, fraud, incorrect passenger information, voluntary failure to travel, or exclusions stated at checkout.
+
+15. CANCELLATION BY TRAVEL PROVIDER OR TRIPO
+15.1 A Travel Provider may cancel, reschedule, overbook, discontinue or modify a service.
+15.2 Where a provider cancels, Tripo will, where reasonably possible, communicate the available alternatives or refund process.
+15.3 Refund amounts depend on what the provider returns and applicable law.
+15.4 Tripo may cancel a Booking for suspected fraud, payment failure, provider unavailability, material pricing error, legal restriction, security concern or other legitimate reason.
+15.5 If Tripo cancels a confirmed Booking for a reason attributable to Tripo and no alternative is accepted, Tripo will provide the applicable refund for amounts received, subject to applicable law and the terms of the Booking.
+
+16. WEATHER AND DYNAMIC RE-PLANNING
+16.1 Weather information may be obtained from third-party forecasting services.
+16.2 Forecasts can be inaccurate, delayed or changed.
+16.3 Tripo may recommend moving, replacing or reordering activities based on weather or operational conditions.
+16.4 Recommendations do not automatically cancel or modify a Booking unless an explicit supported action is completed.
+16.5 Weather-related refunds are governed by the applicable provider's policy unless a special weather protection product applies.
+
+17. USER RESPONSIBILITIES
+17.1 Provide accurate passenger and traveler information.
+17.2 Verify booking details before payment.
+17.3 Obtain required passports, visas, permits, insurance and identification.
+17.4 Arrive at airports, stations, hotels, pickup points and activity locations within the provider's required time.
+17.5 Follow provider safety instructions and local laws.
+17.6 Protect account credentials and payment authentication information.
+17.7 Do not use Tripo for unlawful, fraudulent, abusive or harmful purposes.
+
+18. PAYMENTS
+18.1 Payments may be processed by third-party payment providers.
+18.2 Tripo may tokenize payment information and may not store raw card authentication data where a payment provider handles such information.
+18.3 Users must not share CVV, OTP, passwords or payment authentication codes with Tripo personnel or third parties.
+18.4 A transaction may be subject to bank, card-network, foreign-exchange or other charges outside Tripo's control.
+18.5 Payment failures may cause a Booking request to expire or remain unconfirmed.
+
+19. SECURITY AND FRAUD
+19.1 Tripo may apply fraud detection, device checks, transaction monitoring, rate limits and account-security controls.
+19.2 Tripo may request additional verification for suspicious transactions.
+19.3 A Booking may be held, rejected or cancelled where necessary to prevent fraud or unauthorized payment use.
+19.4 Users must immediately report unauthorized transactions.
+
+20. PRIVACY AND PERSONAL DATA
+20.1 Tripo collects and processes personal information as described in its Privacy Policy.
+20.2 Information may be shared with Travel Providers and service partners to complete requested transactions.
+20.3 Tripo should minimize personal-data collection and use data only for defined purposes.
+20.4 Users may have rights concerning access, correction, deletion, restriction, portability and objection where applicable law provides them.
+20.5 Production deployments should implement appropriate GDPR and applicable local privacy requirements.
+
+21. INTELLECTUAL PROPERTY
+21.1 Tripo and its licensors retain rights in the Platform, software, branding, interfaces, documentation and original content.
+21.2 Users receive a limited, non-exclusive right to use the Platform for lawful personal or authorized business purposes.
+21.3 Users must not copy, reverse engineer, scrape, resell or misuse the Platform except where permitted by law or written authorization.
+
+22. THIRD-PARTY SERVICES
+22.1 Tripo may integrate external APIs and services.
+22.2 External services may experience downtime, latency, data errors, price changes or policy changes.
+22.3 Tripo will use reasonable technical measures such as retries, timeouts, circuit breakers, caching and fallback behavior where appropriate.
+22.4 Tripo does not guarantee uninterrupted availability of third-party services.
+
+23. LIMITATION OF LIABILITY
+23.1 To the maximum extent permitted by applicable law, Tripo is not responsible for losses caused solely by a Travel Provider's acts, omissions, delays, cancellations, overbooking, service failures, weather, government action or other events outside Tripo's reasonable control.
+23.2 Nothing in these Terms excludes liability that cannot lawfully be excluded or limited.
+23.3 Where Tripo is legally responsible, its liability will be limited to the amount permitted by applicable law and, where appropriate, the amount paid for the affected Tripo service.
+
+24. FORCE MAJEURE
+24.1 Tripo and/or Travel Providers may be affected by Force Majeure Events.
+24.2 Tripo will use reasonable efforts to communicate disruptions and available alternatives.
+24.3 Refunds or credits arising from a Force Majeure Event depend on provider rules and applicable law.
+
+25. COMPLAINTS AND DISPUTES
+25.1 Users should first contact Tripo support with the Booking identifier and details of the issue.
+25.2 Tripo will investigate complaints using booking, payment and provider records.
+25.3 Nothing prevents a User from exercising mandatory consumer or statutory rights.
+25.4 Governing law, jurisdiction and dispute-resolution provisions should be finalized by Tripo's legal counsel for the actual operating jurisdiction.
+
+26. CHANGES TO THESE TERMS
+26.1 Tripo may update these Terms to reflect product, legal, security or operational changes.
+26.2 The latest version will be published through the Platform.
+26.3 Material changes should be communicated where required by applicable law.
+
+27. TERMINATION
+27.1 Users may stop using the Platform at any time.
+27.2 Account closure does not automatically cancel existing Bookings.
+27.3 Tripo may suspend or terminate access for material breach, fraud, security risk or legal reasons.
+
+28. CONTACT
+For testing purposes:
+Tripo Customer Support
+Email: support@tripo.com
+Phone: +91-12345-12345
+Support Hours: 24/7 automated support; human support subject to availability
+
+END OF TERMS AND CONDITIONS

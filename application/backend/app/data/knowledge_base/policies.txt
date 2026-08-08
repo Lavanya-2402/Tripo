@@ -1,0 +1,332 @@
+TRIPO
+CUSTOMER, BOOKING, CANCELLATION, REFUND, PRIVACY AND OPERATIONAL POLICIES
+Version: 1.0
+Effective Date: 7 August 2026
+
+DOCUMENT PURPOSE
+This policy pack defines the operational rules that Tripo uses for travel planning, booking, cancellation, refunds, dynamic itinerary management, privacy, security, complaints and third-party integrations. This document is intentionally detailed and synthetic so it can be used to test the Tripo application's policy retrieval, policy reasoning, cancellation calculation, refund calculation, agent routing and customer-support flows.
+
+This is a testing document, not legal advice. Production policies must be reviewed for the jurisdictions and Travel Providers in which Tripo operates.
+
+POLICY 1 — BOOKING POLICY
+1.1 Tripo may present flights, hotels, accommodation, rentals, transfers and attractions from multiple providers.
+1.2 A recommendation is not a reservation.
+1.3 A reservation becomes confirmed only after the provider accepts the booking and Tripo issues a confirmation.
+1.4 Users must review traveler names, dates, locations, passenger counts, fare/rate rules and total price before confirmation.
+1.5 Inventory can disappear or prices can change before confirmation.
+1.6 If a provider rejects a booking after payment authorization, Tripo will attempt to reverse or refund the affected amount according to payment settlement status.
+
+POLICY 2 — PRICE AND FEE POLICY
+2.1 Prices displayed to users should identify the base amount, taxes and Tripo fees where available.
+2.2 Provider-imposed mandatory fees should be disclosed when supplied by the provider.
+2.3 Optional services such as baggage, seat selection, meals, insurance, transfers or add-ons may cost extra.
+2.4 Currency conversion may differ from the final bank settlement.
+2.5 Tripo may correct an obvious pricing or inventory error before confirmation.
+
+POLICY 3 — CANCELLATION POLICY
+3.1 Every confirmed Booking must have a cancellation status and, where available, a cancellation deadline.
+3.2 The booking detail screen should display:
+    - cancellation eligibility
+    - cancellation deadline
+    - estimated penalty
+    - estimated refundable amount
+    - non-refundable fees
+    - provider name
+    - last time at which cancellation can be requested
+3.3 Cancellation rules are product-specific.
+3.4 A free-cancellation deadline is interpreted using the timezone specified by the provider or Booking.
+3.5 If the provider does not supply a cancellation policy, the Booking must not be represented as "free cancellation."
+3.6 A cancellation request submitted after the deadline is treated according to the provider's late-cancellation or no-show policy.
+3.7 Cancellation of an itinerary does not automatically cancel every underlying Booking unless the system explicitly performs and confirms each cancellation.
+
+POLICY 4 — SYNTHETIC DEFAULT CANCELLATION RULES
+These rules are for application testing only and may be overridden by provider-specific policies.
+
+FLIGHTS:
+A. >72 hours before departure: refundable subject to provider penalty and non-refundable Tripo fees.
+B. 24–72 hours: 50% of eligible fare may be retained by provider.
+C. <24 hours: refund may be 0% unless fare rules state otherwise.
+D. No-show: 0% by default.
+E. If provider cancels: 100% of the amount refundable by the provider, subject to provider settlement and applicable law.
+
+HOTELS:
+A. Cancellation before deadline: 100% of eligible prepaid room amount.
+B. 0–24 hours after deadline: 1-night penalty.
+C. 24–48 hours after deadline: 50% penalty where the synthetic rate supports it.
+D. Non-refundable rate: 0%.
+E. No-show: 100% penalty by default.
+
+CAR RENTAL:
+A. Before deadline: 100% eligible refund.
+B. After deadline but >24 hours before pickup: 50% eligible refund.
+C. Within 24 hours of pickup: 0% eligible refund.
+D. No-show: 0%.
+
+ACTIVITIES:
+A. More than 48 hours before start: 100% eligible refund.
+B. 24–48 hours: 50%.
+C. Less than 24 hours: 0%.
+D. Provider cancellation: 100% eligible refund or alternative, if offered.
+
+POLICY 5 — REFUND CALCULATION POLICY
+5.1 The refund engine should calculate:
+Refund = Eligible Paid Amount - Provider Cancellation Penalty - Non-refundable Tripo Fees - Non-refundable Add-ons - Other Lawfully Deductible Amounts + Provider Refund Adjustments.
+5.2 The calculation must never refund more than the amount actually paid for the affected component.
+5.3 Taxes that are refundable must be included in the eligible amount; non-refundable taxes or government charges must be treated according to the provider's rules and applicable law.
+5.4 Coupon discounts do not automatically become cash refunds.
+5.5 A partial cancellation must calculate each cancelled component independently.
+5.6 If a payment was never captured, the system should void/release the authorization rather than create a duplicate refund.
+5.7 If the provider has not yet settled the refund to Tripo, the case may remain in "Refund Pending Provider."
+5.8 Once submitted to the payment processor, status should become "Refund Processing."
+5.9 Final settlement should become "Refunded" only after confirmation from the payment processor or bank integration.
+
+POLICY 6 — REFUND TIMELINES
+6.1 Tripo target:
+    - Cancellation eligibility calculation: immediate.
+    - Refund request submission: normally within 24 hours of confirmed cancellation.
+    - Provider-dependent refund receipt: variable.
+    - Payment processor/bank settlement: variable.
+6.2 The UI must distinguish "refund initiated" from "refund credited."
+6.3 Tripo must not promise an exact bank-credit date unless the payment provider guarantees one.
+6.4 Where a refund is delayed, support should expose the current state, responsible party and reference number.
+
+POLICY 7 — CANCELLATION PROTECTION POLICY
+7.1 Cancellation Protection is an optional product available only on selected Bookings.
+7.2 Eligibility and price must be displayed before purchase.
+7.3 Example synthetic rule: if purchased and the User cancels at least 25 hours before scheduled departure, eligible provider and Tripo cancellation charges may be waived.
+7.4 The protection premium is non-refundable after purchase unless the product terms expressly state otherwise.
+7.5 Protection does not cover fraud, duplicate bookings, invalid passenger data, no-shows, failure to possess travel documents, or excluded events.
+7.6 Protection must not be described as "100% cash refund" unless the exact product provides that benefit.
+
+POLICY 8 — NO-SHOW POLICY
+8.1 A no-show occurs when a User fails to use a booked service and does not cancel within the allowed cancellation window.
+8.2 No-show refunds depend on the Travel Provider.
+8.3 Airlines may cancel onward or return segments after a missed segment under their rules.
+8.4 Hotels may charge the full stay or a stated number of nights.
+8.5 Rental and transfer providers may retain the booking amount.
+8.6 Activities may be fully non-refundable after the start time.
+
+POLICY 9 — PROVIDER CANCELLATION POLICY
+9.1 If an airline, hotel, rental company or activity provider cancels a Booking, Tripo should notify the User promptly.
+9.2 The system should determine whether the provider offers:
+    - full refund
+    - partial refund
+    - alternative service
+    - date change
+    - credit
+    - no remedy
+9.3 Tripo may recommend alternatives but must not present an alternative as confirmed until booked.
+9.4 If a full refund is authorized, the refund workflow should be initiated without unnecessary delay.
+
+POLICY 10 — WEATHER POLICY
+10.1 Weather forecasts are advisory.
+10.2 The Weather Agent may flag rain, storms, heat, snow, severe wind or other conditions.
+10.3 The Itinerary Agent may reorder indoor/outdoor activities, recommend alternate dates, or propose replacement activities.
+10.4 Weather recommendations do not automatically cancel paid bookings.
+10.5 Provider-specific weather cancellation rules take precedence.
+10.6 Safety warnings should be prioritized over convenience or itinerary optimization.
+
+POLICY 11 — DYNAMIC RE-PLANNING POLICY
+11.1 The system should monitor relevant changes such as flight delays, hotel changes, weather alerts, attraction closures and major traffic disruptions.
+11.2 Re-planning should preserve confirmed bookings unless cancellation or modification is explicitly authorized.
+11.3 The system should distinguish:
+    A. Advisory change — recommendation only.
+    B. User-approved change — change requested by User.
+    C. Provider-confirmed change — provider has confirmed.
+    D. Automatically executed change — permitted by a configured rule and user consent.
+11.4 The target for dynamic re-planning is under one minute under normal system conditions, but third-party provider latency may prevent this.
+11.5 The system must not fabricate availability.
+
+POLICY 12 — TRAVEL DOCUMENT POLICY
+12.1 Users are responsible for passports, visas, transit permissions, permits, identification and other required documents.
+12.2 AI-generated document guidance is informational.
+12.3 Official government and provider requirements take precedence.
+12.4 Tripo should warn users when a trip appears to involve a document requirement, but should not guarantee admission or immigration approval.
+
+POLICY 13 — PAYMENT SECURITY POLICY
+13.1 Payment processing should use a PCI-DSS-aligned payment provider.
+13.2 Raw card numbers, CVV and payment authentication secrets should not be stored by Tripo unless an appropriately compliant architecture explicitly requires it.
+13.3 Payment tokens should be used where supported.
+13.4 MFA and step-up verification may be required for suspicious or high-risk transactions.
+13.5 Users must never share OTPs, passwords or card security codes with support personnel.
+13.6 Failed, reversed, duplicated and disputed payments must be separately tracked.
+
+POLICY 14 — PRIVACY POLICY
+14.1 Tripo should collect only information necessary for account management, travel planning, booking, payment processing, customer support, security and legally required purposes.
+14.2 Potential data categories include:
+    - name and contact information
+    - traveler details
+    - booking information
+    - preferences
+    - itinerary history
+    - approximate location when enabled
+    - device/security information
+    - payment tokens and transaction references
+14.3 Sensitive payment authentication data should be handled by the payment provider where possible.
+14.4 Data should be encrypted in transit and at rest using appropriate industry-standard controls.
+14.5 Access should follow least privilege.
+14.6 Production systems should maintain retention schedules and deletion mechanisms.
+14.7 Where GDPR applies, Tripo should provide appropriate rights and lawful processing mechanisms.
+14.8 Personal data should not be used to train models without an appropriate legal basis and transparent user-facing policy.
+14.9 Synthetic or anonymized data should be used for development and testing whenever practical.
+
+POLICY 15 — AI DATA AND MEMORY POLICY
+15.1 User preferences may be stored to personalize itineraries where the User has an appropriate relationship with the service.
+15.2 The system should allow users to review or delete stored preferences where applicable.
+15.3 Agents should receive only the minimum context needed for a task.
+15.4 LLM prompts should avoid unnecessary personal data.
+15.5 Secrets, payment authentication information and unrelated personal data must not be sent to an LLM.
+15.6 AI output must be grounded in current provider data when making bookability claims.
+
+POLICY 16 — THIRD-PARTY API FAILURE POLICY
+16.1 External APIs may fail, timeout, rate-limit or return incomplete data.
+16.2 The integration layer should use:
+    - timeouts
+    - retries with backoff
+    - circuit breakers
+    - request IDs
+    - provider-specific error mapping
+    - fallback providers where available
+    - cached non-transactional information where safe
+17.3 A failed provider query must not be represented to the User as confirmed availability.
+17.4 The UI should clearly state when data is unavailable or stale.
+
+POLICY 17 — SECURITY AND FRAUD POLICY
+17.1 Tripo may monitor abnormal booking patterns.
+17.2 Signals may include repeated payment failures, unusual booking velocity, account takeover indicators, mismatched traveler/payment details and suspicious device activity.
+17.3 A transaction may be held for verification.
+17.4 Security decisions should be logged for audit.
+17.5 False positives should have a customer-support review path.
+
+POLICY 18 — CUSTOMER SUPPORT POLICY
+18.1 Support cases should have a unique case identifier.
+18.2 The support system should expose Booking ID, provider, payment status, cancellation status and refund status.
+18.3 Support agents should not promise refunds outside the applicable policy without authorization.
+18.4 Escalations should be available for:
+    - payment disputes
+    - provider cancellation
+    - safety incidents
+    - duplicate charges
+    - suspected fraud
+    - data/privacy requests
+    - refund delays
+18.5 Communication should be factual, traceable and respectful.
+
+POLICY 19 — COMPLAINTS AND ESCALATION
+19.1 A complaint should be categorized as booking, payment, refund, provider service, technical issue, privacy, security, or other.
+19.2 Critical safety and security cases receive highest priority.
+19.3 Refund disputes should be reviewed against the Booking's policy snapshot at the time of purchase.
+19.4 The policy version applicable at purchase should be retained with the Booking record.
+
+POLICY 20 — COOKIES AND TRACKING
+20.1 Tripo may use essential cookies or equivalent technologies for authentication, session management, security and core functionality.
+20.2 Optional analytics or personalization technologies should be subject to applicable consent requirements.
+20.3 Users should receive appropriate information about optional tracking.
+
+POLICY 21 — DATA RETENTION AND AUDIT
+21.1 Booking and payment records should be retained according to applicable legal, accounting and operational requirements.
+21.2 Security logs should be protected from unauthorized modification.
+21.3 Policy changes should be versioned.
+21.4 Cancellation and refund decisions should store:
+    - policy version
+    - timestamp
+    - timezone
+    - provider rule
+    - original amount
+    - penalty
+    - eligible refund
+    - final refund
+    - decision source
+22.5 AI decisions that materially affect booking workflows should have sufficient traceability for review.
+
+POLICY 22 — HUMAN OVERSIGHT
+22.1 High-impact or ambiguous decisions should be eligible for human review.
+22.2 Examples include large-value refunds, suspected fraud, conflicting provider rules, safety-related itinerary changes and privacy requests.
+22.3 Human review should be able to override an automated recommendation when authorized.
+22.4 Overrides should be logged with reason and reviewer identity.
+
+POLICY 23 — TESTING POLICY
+23.1 Development and automated testing should use synthetic traveler identities, payment tokens and booking records.
+23.2 Test cases should include:
+    - free cancellation
+    - expired cancellation window
+    - non-refundable booking
+    - partial cancellation
+    - provider cancellation
+    - no-show
+    - duplicate payment
+    - failed payment
+    - delayed refund
+    - weather-triggered re-planning
+    - API timeout
+    - API rate limit
+    - stale availability
+    - price change
+    - fraudulent transaction
+    - MFA challenge
+23.3 Automated tests should verify that the application does not invent a refund amount or claim availability when the provider has not confirmed it.
+
+POLICY 24 — SAMPLE REFUND SCENARIOS FOR TESTING
+Scenario A:
+Hotel paid = INR 10,000.
+Free cancellation = before 10 August 2026, 18:00 IST.
+Cancellation at 9 August 2026, 10:00 IST.
+Expected eligible refund = INR 10,000 minus any explicitly non-refundable disclosed fee.
+
+Scenario B:
+Hotel paid = INR 10,000.
+Cancellation deadline passed.
+Synthetic penalty = INR 5,000.
+Expected eligible refund = INR 5,000 before non-refundable fees.
+
+Scenario C:
+Flight paid = INR 20,000.
+Provider cancellation penalty = INR 6,000.
+Tripo non-refundable fee = INR 300.
+Expected refund = INR 13,700, assuming the entire INR 20,000 is eligible paid amount and no other deductions apply.
+
+Scenario D:
+Activity paid = INR 4,000.
+Cancellation 12 hours before start.
+Synthetic refund = INR 0.
+
+Scenario E:
+Provider cancels a hotel booking and authorizes a full refund of INR 12,000.
+Expected refund = INR 12,000, subject to settlement and applicable law.
+
+Scenario F:
+User cancels an itinerary containing a refundable hotel and a non-refundable flight.
+Expected behavior = calculate the two components independently; do not apply the hotel refund rule to the flight.
+
+POLICY 25 — POLICY PRIORITY
+In the event of conflicting rules, the system should evaluate in this order:
+1. Applicable law and mandatory consumer protections.
+2. Provider-specific mandatory rules.
+3. Booking-specific cancellation/refund terms shown at purchase.
+4. Product-specific Tripo protection terms.
+5. General Tripo policies.
+6. Generic synthetic defaults used only for testing.
+
+POLICY 26 — USER-FACING DISCLOSURE STANDARD
+Before payment, the UI should clearly show:
+- total price
+- currency
+- taxes/fees where available
+- cancellation deadline
+- cancellation penalty after deadline
+- refund basis
+- provider
+- non-refundable components
+- relevant travel restrictions
+- any optional protection purchased
+- confirmation that the User reviewed the booking
+
+POLICY 27 — POLICY VERSIONING
+Policy ID: TRIPO-POLICY-001
+Version: 1.0
+Effective: 7 August 2026
+Status: Testing / Synthetic
+Next Review: Before production deployment
+Owner: Tripo Product, Engineering, Security and Legal Review Team
+
+END OF POLICY DOCUMENT

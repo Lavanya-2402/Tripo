@@ -1,0 +1,102 @@
+[
+  {
+    "city": "Paris",
+    "guide": "Paris rewards travelers who mix icons with neighborhood life. The best time to visit is April-June or September-October, when the weather is mild and crowds thinner than peak summer. The Louvre and Musee d'Orsay anchor the art scene; arrive at opening time to beat the lines, especially for the Mona Lisa. Montmartre and the Marais are best explored on foot in the morning before tour groups arrive. Public transit (Metro) is fast and cheap; a Navigo Easy card covers most trips. Tipping is not expected since service is included, though rounding up is appreciated. Many museums are free on the first Sunday of the month, and the Louvre is closed on Tuesdays.",
+    "reviews": [
+      "Stayed near Le Marais and could walk to almost everything — the neighborhood itself was as memorable as the landmarks.",
+      "Skip-the-line tickets for the Louvre are worth every euro; we saved almost two hours.",
+      "Paris in September was perfect — warm days, cool evenings, and none of the August crowds.",
+      "The Metro is confusing at first but once you get the zone system it's the fastest way around the city."
+    ]
+  },
+  {
+    "city": "London",
+    "guide": "London is walkable in chunks connected by an extensive Underground network — get an Oyster card or use contactless payment for the best fares. May-September brings the driest, warmest weather, though rain is possible year-round so pack a compact umbrella regardless of season. Most major museums (British Museum, Tate Modern, National Gallery) are free to enter, with optional donations. Sunday roasts at a traditional pub are a cultural experience worth booking ahead for. Theatre tickets in the West End are often cheaper same-day at TKTS in Leicester Square. Tipping 10-12.5% is customary at sit-down restaurants but not required elsewhere.",
+    "reviews": [
+      "The free museums genuinely rival paid attractions elsewhere — the British Museum alone took us a full day.",
+      "Bring a real umbrella, not a travel one — London rain doesn't care about your budget umbrella.",
+      "Booking a West End show through TKTS the same day saved us almost 40% versus advance booking online.",
+      "Shoreditch felt like a completely different city from the tourist center — worth the detour."
+    ]
+  },
+  {
+    "city": "Tokyo",
+    "guide": "Tokyo is safest and most pleasant to explore March-May (cherry blossoms) or October-November (autumn foliage), avoiding the humid summer. The rail system is extensive and punctual — a Suica or Pasmo IC card works across nearly all trains, subways, and even convenience stores. Cash is still preferred at smaller restaurants and shrines despite the country's tech reputation, so carry yen. Tipping is not practiced and can even cause confusion or offense. Shinjuku and Shibuya are best experienced at night for neon and energy; Asakusa and Yanaka retain an older, quieter Tokyo. Reserve popular sushi and ramen spots in advance where possible, as walk-in waits can exceed an hour.",
+    "reviews": [
+      "Cherry blossom season in late March was unbelievably beautiful but also the most crowded we've ever seen a city.",
+      "The train system is so precise you can set your watch by it — coming from a city with unreliable transit this was a revelation.",
+      "We got turned away trying to tip a ramen chef — good to know in advance that it's genuinely not expected.",
+      "Asakusa in the early morning before tour buses arrive was our favorite hour of the whole trip."
+    ]
+  },
+  {
+    "city": "New York",
+    "guide": "New York City rewards a mix of iconic sights and neighborhood wandering — April-June and September-November offer the most comfortable weather, avoiding summer humidity and winter cold snaps. The subway runs 24/7 and a 7-day unlimited MetroCard or tap-to-pay OMNY is the most economical way to get around. Broadway's TKTS booth in Times Square offers same-day discounted tickets. Many museums operate on a pay-what-you-wish basis on certain evenings (check individual policies). Tipping 18-20% at restaurants is standard and expected. Central Park, the High Line, and Brooklyn Bridge are free and among the most rewarding activities regardless of budget.",
+    "reviews": [
+      "Walking the High Line at sunset into the Meatpacking District was free and one of the best evenings of our trip.",
+      "The subway looks intimidating on a map but the app made it painless — way cheaper than constant rideshares.",
+      "Book Broadway through TKTS if your schedule is flexible — we saw a hit show for half the box office price.",
+      "October was ideal: cool enough to walk all day, warm enough to sit outside for dinner."
+    ]
+  },
+  {
+    "city": "Dubai",
+    "guide": "Dubai's climate makes November-March the only truly comfortable window for outdoor activities — summer temperatures regularly exceed 40C. The Metro is modern, cheap, and air-conditioned, connecting most major attractions including the Dubai Mall and Burj Khalifa. Dress modestly in public spaces (shoulders and knees covered) even though beach and pool areas are more relaxed. Friday is the start of the weekend in the UAE, affecting some business hours. Alcohol is available in licensed hotels and restaurants but not in general retail. Tipping around 10% is appreciated but not mandatory, as many bills already include a service charge.",
+    "reviews": [
+      "November was perfect timing — warm enough for the pool, cool enough to actually enjoy walking outside.",
+      "The Metro to the Burj Khalifa was so easy we didn't bother with a rental car the entire trip.",
+      "Old Dubai (the souks and creek) felt worlds apart from the glossy Downtown skyline — do both.",
+      "Dress code reminders at malls are taken seriously; we saw staff politely ask covered shoulders of a few tourists."
+    ]
+  },
+  {
+    "city": "Singapore",
+    "guide": "Singapore is warm and humid year-round with no true off-season, though shoulder months (February-April) see slightly less rain. The MRT is exceptionally clean, punctual, and cheap — an EZ-Link card covers trains, buses, and even some retail. Hawker centers offer some of the best food in the country at a fraction of restaurant prices; Maxwell and Lau Pa Sat are popular starting points. Chewing gum import is restricted and littering fines are strictly enforced. Tipping is not customary and sometimes actively discouraged. Gardens by the Bay and the Botanic Gardens are highlights that pair well with a half-day each.",
+    "reviews": [
+      "Hawker center food was better than most restaurant meals we've had anywhere, for a third of the price.",
+      "The MRT app made planning effortless — we never waited more than five minutes for a train.",
+      "Bring layers — indoor air conditioning is aggressively cold compared to the outside humidity.",
+      "Gardens by the Bay at night with the light show was worth rearranging our whole itinerary for."
+    ]
+  },
+  {
+    "city": "Sydney",
+    "guide": "Sydney's seasons are reversed from the Northern Hemisphere — December-February is summer and the busiest, priciest travel window, while March-May offers warm days with fewer crowds. The Opal card covers trains, buses, ferries, and light rail; ferries to Manly or Watsons Bay double as a scenic harbor tour for the price of transit. Sun protection is essential even on mild days due to strong UV levels. Tipping is not expected but rounding up is common for good service. Bondi to Coogee is a well-known coastal walk that's free and highly rated by nearly every visitor.",
+    "reviews": [
+      "The ferry to Manly is the best value activity in the city — harbor views for a few dollars.",
+      "We got sunburned on a cloudy day because we underestimated the UV index — wear sunscreen regardless of weather.",
+      "March was a great time to visit: still warm, but the summer crowds and prices had dropped off.",
+      "The Bondi to Coogee walk was the highlight of our whole Australia trip and it didn't cost a cent."
+    ]
+  },
+  {
+    "city": "Rome",
+    "guide": "Rome is most pleasant April-June and September-October, avoiding both summer heat and the busiest crowds. Many major sites (Colosseum, Roman Forum, Vatican Museums) require timed-entry tickets booked well in advance during peak season. Comfortable shoes are non-negotiable given the cobblestones and walking distances between sites. Tap water from the city's public fountains (nasoni) is safe and a local tradition, not just a tourist trick. Dining is later than many visitors expect — restaurants often don't open for dinner until 7:30 or 8pm. A modest cover charge (coperto) at restaurants is standard and not a scam.",
+    "reviews": [
+      "Booking Colosseum tickets three weeks ahead saved us from the same-day line that wrapped around the block.",
+      "Nobody warns you about the cobblestones — pack the most comfortable shoes you own, not your cutest ones.",
+      "Eating dinner at 8pm like locals meant better service and a livelier atmosphere than the early tourist seating.",
+      "The public drinking fountains were genuinely useful and saved us from buying bottled water constantly."
+    ]
+  },
+  {
+    "city": "Barcelona",
+    "guide": "Barcelona's shoulder seasons (April-June, September-October) offer warm weather without peak-summer heat and crowds. The metro is efficient and a T-Casual multi-trip card is the most economical option for stays of a few days. Gaudi sites — Sagrada Familia and Park Guell especially — require advance timed tickets, often selling out days ahead in summer. Pickpocketing is a genuine concern on Las Ramblas and the metro; keep bags zipped and to the front. Lunch is the main meal and many smaller restaurants close mid-afternoon before reopening for a late dinner. Beach and city can both be done in a single well-planned day.",
+    "reviews": [
+      "We booked Sagrada Familia two weeks out and it was already down to only early-morning slots — book earlier than you think you need to.",
+      "Had a bag opened on the metro during a crowded stretch — nothing taken because it was zipped, but it was a close call.",
+      "The mix of beach morning and Gothic Quarter evening in one day was the best single day of our whole Europe trip.",
+      "Restaurants closing 4-7pm caught us off guard the first day — plan lunch and dinner around that gap."
+    ]
+  },
+  {
+    "city": "Mumbai",
+    "guide": "Mumbai is best visited November-February, when humidity and temperatures are lower than the rest of the year; avoid the June-September monsoon unless you specifically want to experience it. Local trains are the fastest way across the city but can be extremely crowded during rush hour — ride-hailing apps are a more comfortable alternative for visitors. Street food at well-trafficked stalls (Mohammed Ali Road, Juhu Beach) is a highlight but start with smaller portions if your stomach isn't acclimated. Bargaining is expected at markets but not in fixed-price shops or malls. Modest dress is appreciated when visiting religious sites regardless of your own beliefs.",
+    "reviews": [
+      "Avoided the local trains during rush hour after one attempt — ride-hailing apps were reliable and not expensive.",
+      "Street food at Juhu Beach in the evening was the single best meal of our India trip.",
+      "November timing meant warm but not brutal heat, and we avoided the monsoon entirely.",
+      "Bargaining at Colaba Causeway market was expected and even the vendors seemed to enjoy the back-and-forth."
+    ]
+  }
+]
