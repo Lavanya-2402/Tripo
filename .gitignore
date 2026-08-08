@@ -20,9 +20,7 @@ build/
 htmlcov/
 *.log
 
-# SQLite databases (local dev data) — except Qdrant vector store inside .data/
-*.db
-*.sqlite
+# SQLite databases — except Qdrant vector store inside .data/
 *.sqlite3
 !.data/**/*.sqlite   # allow Qdrant storage inside .data/
 
